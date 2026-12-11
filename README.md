@@ -37,7 +37,7 @@ Estou em busca do meu **primeiro emprego como desenvolvedor** e aberto a oportun
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="39" height="39" alt="Java" title="Java" />
   &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width="39" height="39" alt="Spring Boot" title="Spring Boot" />
   &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="39" height="39" alt="PostgreSQL" title="PostgreSQL" />
-  &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="39" height="39" alt="C" title="C" />
+  &nbsp; <img src="./assets/icons/c.svg" width="39" height="39" alt="C" title="C" />
   &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="39" height="39" alt="HTML" title="HTML" />
   &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="39" height="39" alt="CSS" title="CSS" />
   &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="39" height="39" alt="JavaScript" title="JavaScript" />
