@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Banner de Daniel da Silva Bagatini — Desenvolvedor Backend Java" width="100%" />
+  <img src="https://raw.githubusercontent.com/Daniel-Bagatini/Daniel-Bagatini/output/banner.svg" alt="Banner de Daniel da Silva Bagatini — Desenvolvedor Backend Java, com as linguagens mais usadas nos repositórios" width="100%" />
 </p>
 
 <p align="center">

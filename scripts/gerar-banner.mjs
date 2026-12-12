@@ -57,7 +57,9 @@ async function somarLinguagens() {
   }
 
   const totais = new Map();
-  for (const repo of repositorios.filter((r) => !r.fork && !r.private)) {
+  // O repositório do perfil fica de fora: o código dele é só este gerador.
+  const projetos = repositorios.filter((r) => !r.fork && !r.private && r.name !== USUARIO);
+  for (const repo of projetos) {
     const branch = encodeURIComponent(repo.default_branch);
     const arvore = await api(`/repos/${repo.full_name}/git/trees/${branch}?recursive=1`);
     for (const arquivo of arvore?.tree ?? []) {
