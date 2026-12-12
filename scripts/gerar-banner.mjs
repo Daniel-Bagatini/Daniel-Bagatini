@@ -99,17 +99,27 @@ function desenharCard(linguagens) {
   const legenda = linguagens.map((l, i) => {
     const cx = esquerda + 6 + Math.floor(i / porColuna) * 180;
     const y = 151 + (i % porColuna) * 36;
+    const atraso = (0.7 + i * 0.2).toFixed(1);
     return (
-      `<circle cx="${cx}" cy="${y - 6}" r="6.5" fill="${l.cor}" stroke="#F5F5F4" stroke-opacity=".25"/>` +
-      `<text x="${cx + 15}" y="${y}">${l.rotulo} ${l.porcento.toFixed(1).replace(".", ",")}%</text>`
+      `<g class="linguagem" style="animation-delay:${atraso}s"><circle cx="${cx}" cy="${y - 6}" r="6.5" fill="${l.cor}" stroke="#F5F5F4" stroke-opacity=".25"/>` +
+      `<text x="${cx + 15}" y="${y}">${l.rotulo} ${l.porcento.toFixed(1).replace(".", ",")}%</text></g>`
     );
   });
 
+  // As animações só definem o estado inicial: sem suporte a elas, o card aparece completo.
   return `
+  <style>
+    @keyframes encher { from { width: 0 } }
+    @keyframes surgir { from { opacity: 0 } }
+    #barra rect { animation: encher 1.6s ease-in-out .3s backwards }
+    .linguagem { animation: surgir .4s ease-in-out backwards }
+    @media (prefers-reduced-motion: reduce) { #barra rect, .linguagem { animation: none } }
+  </style>
   <g id="tecnologias" font-family="Inter, Segoe UI, Arial, sans-serif">
     <clipPath id="barra"><rect x="${esquerda}" y="104" width="${larguraBarra}" height="11" rx="5.5"/></clipPath>
     <rect x="${card.x}" y="${card.y}" width="${card.largura}" height="${card.altura}" rx="10" fill="#12151B" stroke="#3A404C" stroke-width="1.5"/>
     <text x="${esquerda}" y="84" fill="#F89820" font-size="24" font-weight="600">Tecnologias</text>
+    <rect x="${esquerda}" y="104" width="${larguraBarra}" height="11" rx="5.5" fill="#2A2F38"/>
     <g clip-path="url(#barra)">${barra.join("")}</g>
     <g fill="#E7E5E4" font-size="18" font-weight="500">
       ${legenda.join("\n      ")}
