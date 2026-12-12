@@ -1,0 +1,43 @@
+name: Atualiza o banner
+
+on:
+  schedule:
+    - cron: "17 6 * * *" # todo dia, 03:17 no horário de Brasília
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - assets/banner.svg
+      - scripts/gerar-banner.mjs
+      - .github/workflows/banner.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: banner
+  cancel-in-progress: true
+
+jobs:
+  banner:
+    runs-on: ubuntu-latest
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Gera o banner com as linguagens atuais
+        run: node scripts/gerar-banner.mjs
+
+      # A branch "output" guarda só a imagem, para não encher a main de commits automáticos.
+      - name: Publica na branch output
+        working-directory: dist
+        run: |
+          git init -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add banner.svg
+          git commit -q -m "Atualiza o banner"
+          git push -q --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
