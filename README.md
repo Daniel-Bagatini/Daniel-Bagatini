@@ -60,7 +60,7 @@ Estou em busca do meu **primeiro emprego como desenvolvedor** e aberto a oportun
 
 | Repositório | O que você encontra |
 | :--- | :--- |
-| [**Site da Mari**](https://github.com/Daniel-Bagatini/Site-Mariana) | Meu **primeiro site de uso profissional**, feito para uma manicure: portfólio, pedidos de horário online e painel de gestão com agenda e financeiro. Feito com **HTML, CSS e JavaScript** puros e API na **Cloudflare (Pages e D1)**. |
+| [**Site da Mari**](https://github.com/Daniel-Bagatini/Site-Mariana) | Meu **primeiro site de uso profissional**, feito para uma manicure: portfólio, pedidos de horário online e painel de gestão com agenda e financeiro. Feito com **HTML, CSS e JavaScript** puros e API na **Cloudflare (Pages e D1)**. [Ver o site no ar](https://nasmaosdamari.pages.dev). |
 | [**PEAK Wiki**](https://github.com/Daniel-Bagatini/PEAK-Wiki) | Wiki sobre o jogo PEAK com área de comunidade: postagens com imagens, usuários, badges e catálogos de itens. Feito com **Spring Boot, JPA, Thymeleaf e PostgreSQL**. |
 | [**Sistema de Vigilância em Java**](https://github.com/Daniel-Bagatini/Trabalho-Java) | Trabalho de conclusão do 4º semestre. Aplicação Java organizada em camadas com os padrões **DAO, Repository, Facade e Command**, banco H2 e interface em Swing. |
 | [**Explorador MR**](https://github.com/Daniel-Bagatini/Explorador-de-arquivos-VR) | Explorador de arquivos do PC em realidade mista para o Meta Quest, com **TypeScript, Three.js, WebXR e Fastify**. |
